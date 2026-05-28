@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>¿Qué animal eres?</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <section class="hero-card">
+      <div class="hero-header">
+        <h1>¿Qué animal eres?</h1>
+      </div>
+      <p>Esta página fue creada por Bianca Cardona yestá pensada para amantes de los animales. Contesta las preguntas y descubre qué criatura refleja tu personalidad.</p>
+    </section>
+
+    <form id="animalForm" class="form-card">
+      <div class="form-header">
+        <h2>Preguntas para el formulario 🐾</h2>
+        <p>Elige la respuesta que mejor te describe en cada pregunta.</p>
+      </div>
+
+      <fieldset class="question-group">
+        <legend>1. ¿Prefieres trabajar solo o en equipo?</legend>
+        <div class="options">
+          <label><input type="radio" name="question1" value="solo_trabajo" required> Solo</label>
+          <label><input type="radio" name="question1" value="equipo"> En equipo</label>
+        </div>
+      </fieldset>
+
+      <fieldset class="question-group">
+        <legend>2. ¿Qué actividad te gusta más?</legend>
+        <div class="options">
+          <label><input type="radio" name="question2" value="explorar_lugares" required> Explorar lugares</label>
+          <label><input type="radio" name="question2" value="dormir"> Dormir</label>
+          <label><input type="radio" name="question2" value="liderar"> Liderar grupos</label>
+          <label><input type="radio" name="question2" value="crear"> Crear cosas</label>
+        </div>
+      </fieldset>
+
+      <fieldset class="question-group">
+        <legend>3. ¿Cómo reaccionas ante problemas?</legend>
+        <div class="options">
+          <label><input type="radio" name="question3" value="calma" required> Mantengo la calma</label>
+          <label><input type="radio" name="question3" value="rapido"> Actúo rápido</label>
+          <label><input type="radio" name="question3" value="pienso"> Pienso mucho antes</label>
+          <label><input type="radio" name="question3" value="ayuda"> Pido ayuda</label>
+        </div>
+      </fieldset>
+
+      <fieldset class="question-group">
+        <legend>4. ¿Qué lugar prefieres?</legend>
+        <div class="options">
+          <label><input type="radio" name="question4" value="bosque" required> Bosque</label>
+          <label><input type="radio" name="question4" value="montana"> Montaña</label>
+          <label><input type="radio" name="question4" value="playa"> Playa</label>
+          <label><input type="radio" name="question4" value="ciudad"> Ciudad</label>
+        </div>
+      </fieldset>
+
+      <fieldset class="question-group">
+        <legend>5. ¿Qué cualidad te representa más?</legend>
+        <div class="options">
+          <label><input type="radio" name="question5" value="valentia" required> Valentía</label>
+          <label><input type="radio" name="question5" value="inteligencia"> Inteligencia</label>
+          <label><input type="radio" name="question5" value="creatividad"> Creatividad</label>
+          <label><input type="radio" name="question5" value="paciencia"> Paciencia</label>
+        </div>
+      </fieldset>
+
+      <fieldset class="question-group">
+        <legend>6. ¿Cuál es tu momento favorito del día?</legend>
+        <div class="options">
+          <label><input type="radio" name="question6" value="amanecer" required> Amanecer</label>
+          <label><input type="radio" name="question6" value="tarde"> Tarde</label>
+          <label><input type="radio" name="question6" value="noche"> Noche</label>
+          <label><input type="radio" name="question6" value="madrugada"> Madrugada</label>
+        </div>
+      </fieldset>
+
+      <fieldset class="question-group">
+        <legend>7. ¿Cómo son tus amigos contigo?</legend>
+        <div class="options">
+          <label><input type="radio" name="question7" value="divertido" required> Divertido</label>
+          <label><input type="radio" name="question7" value="protector"> Protector</label>
+          <label><input type="radio" name="question7" value="misterioso"> Misterioso</label>
+          <label><input type="radio" name="question7" value="tranquilo"> Tranquilo</label>
+        </div>
+      </fieldset>
+
+      <fieldset class="question-group">
+        <legend>8. ¿Qué harías en una aventura?</legend>
+        <div class="options">
+          <label><input type="radio" name="question8" value="guiar" required> Guiar al grupo</label>
+          <label><input type="radio" name="question8" value="observar"> Observar el entorno</label>
+          <label><input type="radio" name="question8" value="explorar_aventura"> Explorar solo</label>
+          <label><input type="radio" name="question8" value="ayudar"> Ayudar a todos</label>
+        </div>
+      </fieldset>
+
+      <fieldset class="question-group">
+        <legend>9. ¿Qué color te gusta más?</legend>
+        <div class="options">
+          <label><input type="radio" name="question9" value="negro" required> Negro</label>
+          <label><input type="radio" name="question9" value="azul"> Azul</label>
+          <label><input type="radio" name="question9" value="verde"> Verde</label>
+          <label><input type="radio" name="question9" value="rojo"> Rojo</label>
+        </div>
+      </fieldset>
+
+      <fieldset class="question-group">
+        <legend>10. ¿Qué tipo de música prefieres?</legend>
+        <div class="options">
+          <label><input type="radio" name="question10" value="relajante" required> Relajante</label>
+          <label><input type="radio" name="question10" value="rock"> Rock</label>
+          <label><input type="radio" name="question10" value="pop"> Pop</label>
+          <label><input type="radio" name="question10" value="electronica"> Electrónica</label>
+        </div>
+      </fieldset>
+
+      <fieldset class="question-group">
+        <legend>11. ¿Qué te da más energía?</legend>
+        <div class="options">
+          <label><input type="radio" name="question11" value="personas" required> Estar con personas</label>
+          <label><input type="radio" name="question11" value="solo_estar"> Estar solo</label>
+          <label><input type="radio" name="question11" value="aprender"> Aprender cosas nuevas</label>
+          <label><input type="radio" name="question11" value="competir"> Competir</label>
+        </div>
+      </fieldset>
+
+      <fieldset class="question-group">
+        <legend>12. ¿Cuál sería tu poder ideal?</legend>
+        <div class="options">
+          <label><input type="radio" name="question12" value="velocidad" required> Velocidad</label>
+          <label><input type="radio" name="question12" value="inteligencia"> Inteligencia</label>
+          <label><input type="radio" name="question12" value="fuerza"> Fuerza</label>
+          <label><input type="radio" name="question12" value="invisibilidad"> Invisibilidad</label>
+        </div>
+      </fieldset>
+
+      <button type="submit">Ver mi animal</button>
+    </form>
+  </main>
+
+  <div id="overlay" class="overlay hidden">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button id="closeButton" class="close-button" aria-label="Cerrar resultado">×</button>
+      <h2 id="modalTitle">Tu animal interior</h2>
+      <img id="animalImage" src="" alt="Foto del animal" />
+      <p id="resultText"></p>
+      <button id="closeModalButton" type="button" class="secondary-button">Cerrar</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
